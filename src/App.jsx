@@ -14,6 +14,7 @@ import ScrollIntoView from './teaching/ScrollIntoView'
 import Stopwatch from './Features/Stopwatch/StopWatch'
 import StopWatchTwo from './Features/Stopwatch/StopWatchTwo'
 import Otp from './Features/OTP/Otp'
+import Otp2 from './Features/OTP/Otp2'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -26,7 +27,8 @@ function App() {
     
     {/* <MasterComponent/> */}
     {/* <TaskInterface/> */}
-    <Otp/>
+    {/* <Otp/> */}
+    <Otp2/>
     
     </>
   )
