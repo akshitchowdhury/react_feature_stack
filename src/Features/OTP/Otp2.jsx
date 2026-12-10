@@ -21,12 +21,20 @@ const Otp2 = () => {
             otpRef.current[indx + 1].focus();
         }
     };
+
+const handlePaste = (e)=>{
+     console.log(e.clipboardData.getData('text/plain'))
+     let pastedContent = e.clipboardData.getData('text/plain')
+     const otpArr = pastedContent.split("")
+     console.log(otpArr)
+     setOtp(otpArr)
+}
   return (
     <div className='flex fex-row gap-4 '>
         {
             otp.map((item,index)=>(<>
             <input ref={(el)=> (otpRef.current[index] = el)}
-            onKeyDown={(e)=>console.log(e.target.value)}
+            onPaste={(e)=>handlePaste(e)}
             maxLength={1}
             onChange={(e)=>handleOtpChange(e,index)} value={item} className='w-10 h-10 rounded-md border-2 border-red-400'/>
                 
